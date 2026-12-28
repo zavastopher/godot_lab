@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://bsgm3ruahsffw"]
 
+[ext_resource type="Script" uid="uid://gvuqeb0emhjl" path="res://script_lab.gd" id="1_7mycd"]
 [ext_resource type="PackedScene" uid="uid://dyg22deadxbb0" path="res://label.tscn" id="1_h2yge"]
 [ext_resource type="Texture2D" uid="uid://bmvijv42cbhyh" path="res://icon.svg" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://cle3b3k072myu" path="res://star.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://cemv7ccrrnw0u" path="res://cloud.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://cubmr7fxyydfl" path="res://drifter.tscn" id="5_lquwl"]
 
 [node name="Main" type="Node2D" unique_id=1815839091]
+script = ExtResource("1_7mycd")
 
 [node name="Label" parent="." unique_id=1885325064 instance=ExtResource("1_h2yge")]
 
@@ -37,3 +40,12 @@ position = Vector2(91.68, 199)
 
 [node name="Star2" parent="." unique_id=1022275123 instance=ExtResource("2_0xm2m")]
 position = Vector2(288, 202)
+
+[node name="Drifter3" parent="." unique_id=1292360716 instance=ExtResource("5_lquwl")]
+position = Vector2(295, 528)
+
+[node name="Drifter2" parent="." unique_id=32611551 instance=ExtResource("5_lquwl")]
+position = Vector2(576, 265)
+
+[node name="Drifter" parent="." unique_id=669167126 instance=ExtResource("5_lquwl")]
+position = Vector2(821, 381)
