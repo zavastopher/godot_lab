@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bsgm3ruahsffw"]
+
+[ext_resource type="PackedScene" uid="uid://dyg22deadxbb0" path="res://label.tscn" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bmvijv42cbhyh" path="res://icon.svg" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cle3b3k072myu" path="res://star.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cemv7ccrrnw0u" path="res://cloud.tscn" id="2_1bvp3"]
+
+[node name="Main" type="Node2D" unique_id=1815839091]
+
+[node name="Label" parent="." unique_id=1885325064 instance=ExtResource("1_h2yge")]
+
+[node name="Node2D" parent="Label" unique_id=2028989810 instance=ExtResource("2_1bvp3")]
+position = Vector2(732, 54.99997)
+rotation = -0.6195919
+
+[node name="Node2D2" parent="Label" unique_id=772932688 instance=ExtResource("2_1bvp3")]
+position = Vector2(485, 66)
+rotation = 0.4712389
+
+[node name="Node2D3" parent="Label" unique_id=2081639489 instance=ExtResource("2_1bvp3")]
+position = Vector2(303, 96)
+
+[node name="Node2D4" parent="Label" unique_id=930856488 instance=ExtResource("2_1bvp3")]
+position = Vector2(94.00001, 76)
+scale = Vector2(1.55, 1.55)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=744537140]
+position = Vector2(141, 58)
+texture = ExtResource("1_ig7tw")
+
+[node name="Star" parent="." unique_id=42504324 instance=ExtResource("2_0xm2m")]
+position = Vector2(453, 125)
+rotation = -0.87266463
+
+[node name="Star3" parent="." unique_id=1129069980 instance=ExtResource("2_0xm2m")]
+position = Vector2(91.68, 199)
+
+[node name="Star2" parent="." unique_id=1022275123 instance=ExtResource("2_0xm2m")]
+position = Vector2(288, 202)

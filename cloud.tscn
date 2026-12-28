@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://cemv7ccrrnw0u"]
+
+[ext_resource type="Texture2D" uid="uid://bmvijv42cbhyh" path="res://icon.svg" id="1_4rphk"]
+
+[node name="Node2D" type="Node2D" unique_id=2028989810]
+modulate = Color(0.3254902, 1, 1, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1140976163]
+position = Vector2(-4, -24)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1726158145]
+position = Vector2(-27, -8)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=2125141416]
+position = Vector2(-1, -3)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=343311368]
+position = Vector2(28, -10)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1170684905]
+position = Vector2(-48, 2)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D6" type="Sprite2D" parent="." unique_id=156187794]
+position = Vector2(-36, 7)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D7" type="Sprite2D" parent="." unique_id=287136787]
+position = Vector2(-1, 7.000001)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D8" type="Sprite2D" parent="." unique_id=33400206]
+position = Vector2(34, 6.000001)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D9" type="Sprite2D" parent="." unique_id=78316202]
+position = Vector2(-71, 8.000001)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")
+
+[node name="Sprite2D10" type="Sprite2D" parent="." unique_id=18390412]
+position = Vector2(-59, -22)
+scale = Vector2(0.3046875, 0.3046875)
+texture = ExtResource("1_4rphk")

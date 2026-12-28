@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dyg22deadxbb0"]
+
+[node name="Label" type="Label" unique_id=1885325064]
+offset_right = 133.0
+offset_bottom = 23.0
+text = "Hello, Godot Lab!"
