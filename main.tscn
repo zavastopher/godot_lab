@@ -42,10 +42,11 @@ position = Vector2(91.68, 199)
 position = Vector2(288, 202)
 
 [node name="Drifter3" parent="." unique_id=1292360716 instance=ExtResource("5_lquwl")]
-position = Vector2(295, 528)
+position = Vector2(528, 370)
 
 [node name="Drifter2" parent="." unique_id=32611551 instance=ExtResource("5_lquwl")]
-position = Vector2(576, 265)
+position = Vector2(527, 369)
 
 [node name="Drifter" parent="." unique_id=669167126 instance=ExtResource("5_lquwl")]
-position = Vector2(821, 381)
+position = Vector2(529, 371)
+speed = -500.0
