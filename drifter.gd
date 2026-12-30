@@ -1,5 +1,9 @@
 extends Sprite2D
 
+signal bounced(count: int)
+
+var bounces := 0
+
 @export var spin_speed := 200.0
 @export var speed := 200.0
 @onready var speedo: Label = $Speedo
@@ -13,9 +17,18 @@ func _process(delta: float) -> void:
 	if position.x < 0.0 or position.x > screen.x:
 		direction.x = -direction.x
 		position.x = clampf(position.x, 0.0, screen.x)
+		bounce()
 	if position.y < 0.0 or position.y > screen.y:
 		direction.y = -direction.y
 		position.y = clampf(position.y, 0.0, screen.y)
+		bounce()
 	
 	speedo.text = "%d px/s" % speed
 	
+func bounce() -> void:
+	bounces += 1
+	bounced.emit(bounces)
+
+func freeze() -> void:
+	speed = 0.0
+	spin_speed = 0.0

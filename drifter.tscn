@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://js4pr3f7byfq" path="res://180px-Normal_Drifter.png" id="1_6y2kp"]
 [ext_resource type="Script" uid="uid://drrpva13ibtc6" path="res://drifter.gd" id="2_iphqk"]
 
-[node name="Drifter" type="Sprite2D" unique_id=669167126]
+[node name="Drifter" type="Sprite2D" unique_id=669167126 groups=["drifters"]]
 texture = ExtResource("1_6y2kp")
 script = ExtResource("2_iphqk")
 spin_speed = 1.0

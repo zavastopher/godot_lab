@@ -31,9 +31,17 @@ offset_right = 40.0
 offset_bottom = 81.0
 
 [node name="Ticker" type="Timer" parent="." unique_id=1648631250]
+autostart = true
 
 [node name="Drifter3" parent="." unique_id=1854065204 instance=ExtResource("1_xbf8g")]
 position = Vector2(582, 245)
 speed = 200.0
 
+[node name="FreezeAll" type="Button" parent="." unique_id=10777398]
+offset_top = 104.0
+offset_right = 82.0
+offset_bottom = 135.0
+text = "Freeze all"
+
 [connection signal="pressed" from="ClickMe" to="." method="_on_click_me_pressed"]
+[connection signal="pressed" from="FreezeAll" to="." method="_on_freeze_all_pressed"]
