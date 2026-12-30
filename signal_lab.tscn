@@ -1,10 +1,16 @@
 [gd_scene format=3 uid="uid://cc0dadib5fkwl"]
 
 [ext_resource type="Script" uid="uid://tdugrrbm46xt" path="res://signal_lab.gd" id="1_suwom"]
-[ext_resource type="PackedScene" uid="uid://cubmr7fxyydfl" path="res://drifter.tscn" id="1_xbf8g"]
+[ext_resource type="PackedScene" uid="uid://cubmr7fxyydfl" path="res://drifter/drifter.tscn" id="1_xbf8g"]
+[ext_resource type="Script" uid="uid://fs8mmhua7an" path="res://drifter/drifter_style.gd" id="2_503dc"]
+[ext_resource type="Resource" uid="uid://bxbvr5dtj3hty" path="res://drifter/styles/calm.tres" id="3_lyn3h"]
+[ext_resource type="Resource" uid="uid://btvpgrkohp6rw" path="res://drifter/styles/frantic.tres" id="4_503dc"]
+[ext_resource type="Resource" uid="uid://bj50tphn45ltc" path="res://drifter/styles/livley.tres" id="5_o1rf4"]
 
 [node name="SignalLab" type="Node2D" unique_id=200779842]
 script = ExtResource("1_suwom")
+wait_time = 10.0
+styles = Array[ExtResource("2_503dc")]([ExtResource("4_503dc"), ExtResource("5_o1rf4"), ExtResource("3_lyn3h")])
 
 [node name="Drifter" parent="." unique_id=669167126 instance=ExtResource("1_xbf8g")]
 position = Vector2(595, 346)
@@ -13,23 +19,6 @@ speed = 300.0
 [node name="Drifter2" parent="." unique_id=373258948 instance=ExtResource("1_xbf8g")]
 position = Vector2(524, 386)
 
-[node name="ClickMe" type="Button" parent="." unique_id=290635720]
-offset_right = 8.0
-offset_bottom = 8.0
-text = "Click me"
-
-[node name="Counter" type="Label" parent="." unique_id=1916835910]
-offset_left = 5.0
-offset_top = 31.0
-offset_right = 67.0
-offset_bottom = 54.0
-text = "Clicks: 0"
-
-[node name="Status" type="Label" parent="." unique_id=683622652]
-offset_top = 58.0
-offset_right = 40.0
-offset_bottom = 81.0
-
 [node name="Ticker" type="Timer" parent="." unique_id=1648631250]
 autostart = true
 
@@ -37,11 +26,37 @@ autostart = true
 position = Vector2(582, 245)
 speed = 200.0
 
-[node name="FreezeAll" type="Button" parent="." unique_id=10777398]
-offset_top = 104.0
-offset_right = 82.0
-offset_bottom = 135.0
+[node name="HBoxContainer" type="VBoxContainer" parent="." unique_id=1938518199]
+offset_right = 306.0
+offset_bottom = 155.0
+alignment = 1
+
+[node name="ClickMe" type="Button" parent="HBoxContainer" unique_id=290635720]
+layout_mode = 2
+text = "Click me"
+
+[node name="Counter" type="Label" parent="HBoxContainer" unique_id=1916835910]
+layout_mode = 2
+text = "Clicks: 0"
+
+[node name="Status" type="Label" parent="HBoxContainer" unique_id=683622652]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="FreezeAll" type="Button" parent="HBoxContainer" unique_id=10777398]
+layout_mode = 2
 text = "Freeze all"
 
-[connection signal="pressed" from="ClickMe" to="." method="_on_click_me_pressed"]
-[connection signal="pressed" from="FreezeAll" to="." method="_on_freeze_all_pressed"]
+[node name="ThawAll" type="Button" parent="HBoxContainer" unique_id=1342340086]
+layout_mode = 2
+text = "Thaw all"
+
+[node name="AddDrifter" type="Button" parent="HBoxContainer" unique_id=1209757490]
+layout_mode = 2
+text = "Add Drifter
+"
+
+[connection signal="pressed" from="HBoxContainer/ClickMe" to="." method="_on_click_me_pressed"]
+[connection signal="pressed" from="HBoxContainer/FreezeAll" to="." method="_on_freeze_all_pressed"]
+[connection signal="pressed" from="HBoxContainer/ThawAll" to="." method="_on_thaw_all_pressed"]
+[connection signal="pressed" from="HBoxContainer/AddDrifter" to="." method="_on_add_drifter_pressed"]

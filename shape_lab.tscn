@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bra6gmwgxoppb"]
+
+[ext_resource type="Texture2D" uid="uid://bmvijv42cbhyh" path="res://icon.svg" id="1_bd6n7"]
+[ext_resource type="PackedScene" uid="uid://4at83n8j714u" path="res://big_box.tscn" id="1_f5tr0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f5tr0"]
+size = Vector2(64, 64)
+
+[node name="ShapeLab" type="Node2D" unique_id=1998812295]
+
+[node name="Sprite2D" parent="." unique_id=1347021017 instance=ExtResource("1_f5tr0")]
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=97060052]
+position = Vector2(145, 0)
+texture = ExtResource("1_bd6n7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D2" unique_id=1959102128]
+shape = SubResource("RectangleShape2D_f5tr0")

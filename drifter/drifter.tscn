@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cubmr7fxyydfl"]
+
+[ext_resource type="Texture2D" uid="uid://js4pr3f7byfq" path="res://drifter/180px-Normal_Drifter.png" id="1_rphxr"]
+[ext_resource type="Script" uid="uid://drrpva13ibtc6" path="res://drifter/drifter.gd" id="2_4h22l"]
+
+[node name="Drifter" type="Sprite2D" unique_id=669167126 groups=["drifters"]]
+texture = ExtResource("1_rphxr")
+script = ExtResource("2_4h22l")
+spin_speed = 1.0
+speed = 500.0
+
+[node name="Speedo" type="Label" parent="." unique_id=861710109]
+offset_left = -84.0
+offset_top = -88.0
+offset_right = -44.0
+offset_bottom = -65.0

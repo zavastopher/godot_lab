@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="Hints" format=3 uid="uid://8ueagwm4fbv2"]
+
+[ext_resource type="Script" uid="uid://bgrds1ayv7yc" path="res://hints.gd" id="1_ntxfk"]
+
+[resource]
+script = ExtResource("1_ntxfk")
+metadata/_custom_type_script = "uid://bgrds1ayv7yc"
