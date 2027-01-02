@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://y614pqn5qsr3"]
+
+[ext_resource type="Texture2D" uid="uid://bmvijv42cbhyh" path="res://icon.svg" id="1_o0tol"]
+[ext_resource type="Script" uid="uid://wum7eug4l3er" path="res://mover.gd" id="1_y52sk"]
+
+[node name="Mover" type="Sprite2D" unique_id=21203581]
+texture = ExtResource("1_o0tol")
+script = ExtResource("1_y52sk")

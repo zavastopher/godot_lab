@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bkdgat1a3rae"]
+
+[ext_resource type="Texture2D" uid="uid://bmvijv42cbhyh" path="res://icon.svg" id="1_bvu2m"]
+[ext_resource type="Script" uid="uid://d1fl7seehyxmy" path="res://firefly_catch/firefly.gd" id="2_sguak"]
+
+[node name="firefly" type="Sprite2D" unique_id=1047082075]
+modulate = Color(0.8437895, 0.8391288, 0, 1)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_bvu2m")
+script = ExtResource("2_sguak")

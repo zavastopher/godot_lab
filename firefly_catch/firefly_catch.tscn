@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dfqxidgme5slh"]
+
+[ext_resource type="Script" uid="uid://bk5uxqbgdlcxa" path="res://firefly_catch/firefly_catch.gd" id="1_7laru"]
+[ext_resource type="Texture2D" uid="uid://bmvijv42cbhyh" path="res://icon.svg" id="1_exx8y"]
+[ext_resource type="Script" uid="uid://buow8ggk58vf6" path="res://firefly_catch/jar.gd" id="2_jxkjt"]
+
+[node name="FireflyCatch" type="Node2D" unique_id=859944370]
+script = ExtResource("1_7laru")
+
+[node name="Jar" type="Sprite2D" parent="." unique_id=1556515745]
+modulate = Color(0.6031515, 0.911763, 0.99999994, 1)
+position = Vector2(569, 312)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_exx8y")
+script = ExtResource("2_jxkjt")
+speed = 600.0
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=565326662]
+wait_time = 0.8
+autostart = true
+
+[node name="RoundTimer" type="Timer" parent="." unique_id=1604636187]
+wait_time = 30.0
+one_shot = true
+autostart = true
+
+[node name="Score" type="Label" parent="." unique_id=285240703]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Fireflies: 0"
+
+[node name="TimeLeft" type="Label" parent="." unique_id=1114860118]
+unique_name_in_owner = true
+offset_left = 1015.0
+offset_right = 1055.0
+offset_bottom = 23.0
